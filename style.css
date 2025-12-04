@@ -1,0 +1,127 @@
+/* ---------------------------------------
+   웹폰트
+---------------------------------------- */
+@font-face {
+    font-family: 'HallimGothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2204@1.0/HallymGothic-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HallimGothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2204@1.0/HallymGothic-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HallimGothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2204@1.0/HallymGothic-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    font-family: "HallimGothic", sans-serif;
+    background: #FCF9F4;
+    font-size: 14px;
+}
+
+
+/* HERO 컨테이너 */
+.hero {
+    width: 100vw;   
+    height: 600px;
+    overflow: hidden;
+    position: relative;
+    background: none; /* 영상 로딩 전 백그라운드 */
+}
+
+/* 비디오 스타일 */
+.hero-video {
+    width: 100vw;          /* 가로는 뷰포트 기준 꽉 채움 */
+    height: auto;          /* 세로 비율 유지 */
+    position: absolute;
+    bottom: 0%;             
+    left: 50%;             
+    transform: translateX(-50%);  
+    object-fit: cover;     /* 프레임 안에서 꽉 채움 */
+}
+/* ---------------------------------------
+   NAV
+---------------------------------------- */
+
+/* nav-container 중앙 정렬 */
+.nav-container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;               /* 항상 중앙 정렬 */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.nav-columns {
+    padding-top: 40px;
+    display: flex;
+    gap: 48px;
+}
+
+.nav-column {
+    width: 142px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nav-title {
+
+    color: #1A1918;
+}
+
+.nav-items {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-items div {
+
+    color: #807D77;
+}
+
+/* 로고 위치 */
+.logo {
+    width: 177px;
+    height: 60px;
+    position: relative;
+}
+
+/* 실제 SVG 들어올 예정이니 박스만 유지 */
+.logo-box {
+    width: 160px;
+    height: 54px;
+    position: absolute;
+    left: 85px;
+    top: 27px;
+}
+
+/* ---------------------------------------
+   NAV HOVER EFFECT
+---------------------------------------- */
+
+.nav-title,
+.nav-items div {
+    padding: 2px; /* hover 영역 확보용, 필요시 조정 가능 */
+    transition: background-color 0.2s ease, font-weight 0.2s ease;
+}
+
+/* hover 효과 */
+.nav-title:hover,
+.nav-items div:hover {
+    background-color: rgba(229, 225, 218, 0.8); /* #E5E1DA 15% */
+    font-weight: 500; /* Medium 굵기 */
+    cursor: pointer;
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script>
+    if (window.innerWidth > 768) {
+        window.location.href = "index.html";
+    }
+</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <link rel="stylesheet" href="style_mobile.css" />
+    <title>경춘선숲길 모바일</title>
+</head>
+
+<body>
+    <header class="mobile-header">
+        <div class="mobile-logo">
+        </div>
+
+        <div class="hamburger" id="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="menu-overlay" id="menu-overlay"></div>
+    <!-- 전체 화면 Hero (영상) -->
+    <section class="mobile-hero">
+        <video class="mobile-hero-video" src="썸네일_모바일.mp4" autoplay muted loop playsinline></video>
+    </section>
+
+    <!-- 햄버거 메뉴 -->
+    <nav class="mobile-menu" id="mobile-menu">
+        <ul>
+
+            <li class="menu-title">공원 소개
+                <ul class="submenu">
+                    <li>개요</li>
+                    <li>역사와 변천</li>
+                    <li>구간별 소개</li>
+                    <li>로컬 브랜드 비전</li>
+                </ul>
+            </li>
+
+            <li class="menu-title">공원 안내
+                <ul class="submenu">
+                    <li>찾아오시는 길</li>
+                    <li>이용 수칙</li>
+                    <li>반려견 동반 안내</li>
+                    <li>주변 편의 시설</li>
+                </ul>
+            </li>
+
+            <li class="menu-title">프로그램
+                <ul class="submenu">
+                    <li>정기 프로그램</li>
+                    <li>상시 체험 프로그램</li>
+                    <li>행사 일정</li>
+                    <li>참여 안내</li>
+                </ul>
+            </li>
+
+            <li class="menu-title">아카이브
+                <ul class="submenu">
+                    <li>사계절 아카이브</li>
+                    <li>방문객 이야기</li>
+                    <li>보도 자료 / 연구</li>
+                    <li>경춘선 식물 도감</li>
+                    <li>브랜드 자료실</li>
+                </ul>
+            </li>
+
+            <li class="menu-title">자주 묻는 질문
+                <ul class="submenu">
+                    <li>FAQ</li>
+                    <li>민원 안내</li>
+                </ul>
+            </li>
+
+        </ul>
+    </nav>
+
+    <script src="script_mobile.js"></script>
+</body>
+</html>
